@@ -1,5 +1,5 @@
 # pybamm-charging-demo
-Why does a battery charge to 80% quickly... and then take forever to reach 100%?
+
 # CC-CV charging simulation with PyBaMM
 
 Why does the last 20% of charging take so long? This simulates a 5 Ah NMC cell
